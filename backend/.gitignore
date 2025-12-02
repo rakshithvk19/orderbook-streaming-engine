@@ -1,0 +1,26 @@
+# Build
+/target
+
+# Environment/Secrets
+.env
+.env.local
+.env.*.local
+*.credentials.txt
+
+# Generated outputs
+output.csv
+orderbook_final.json
+*.json.bak
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Rust specific
+**/*.rs.bk

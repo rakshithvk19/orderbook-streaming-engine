@@ -1,0 +1,82 @@
+# ===================
+# Credentials/Secrets
+# ===================
+.env
+.env.local
+.env.*.local
+*.credentials.txt
+*.pem
+*.key
+
+# ===================
+# Generated outputs
+# ===================
+orderbook_final.json
+output.csv
+*.json.bak
+
+# ===================
+# Build artifacts
+# ===================
+# Rust
+target/
+**/*.rs.bk
+Cargo.lock
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# ===================
+# Large data files
+# ===================
+*.dbn
+*.csv
+!*.example.csv
+
+# ===================
+# IDE / Editor
+# ===================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-*
+
+# ===================
+# OS files
+# ===================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===================
+# Logs
+# ===================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===================
+# Test & Coverage
+# ===================
+coverage/
+*.lcov
+.nyc_output/
+
+# ===================
+# Misc
+# ===================
+*.tmp
+*.temp
+*.cache
+.eslintcache
