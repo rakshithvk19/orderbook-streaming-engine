@@ -80,3 +80,14 @@ coverage/
 *.temp
 *.cache
 .eslintcache
+
+# ===================
+# Claude Code
+# ===================
+# The code graph, the agents' working notes and personal overrides
+graphify-out/
+.graphifyignore
+ignored/
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/worktrees/

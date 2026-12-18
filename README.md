@@ -2,6 +2,8 @@
 
 High-performance order book reconstruction system with real-time streaming, time-series storage, and observability.
 
+> First built in 2025. Now being revamped with a terminal-style interface, containers and CI.
+
 ## Overview
 
 A high-performance order book streaming engine that processes market-by-order (MBO) data from Databento's binary format and reconstructs a live order book. Built on Tokio's async runtime, the system streams to multiple consumers via TCP and WebSocket protocols. Features a React frontend with real-time controls to start/stop processing and enable/disable individual components on the fly.
